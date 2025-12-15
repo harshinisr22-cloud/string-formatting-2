@@ -1,0 +1,5 @@
+str1=" hello my name is {0} {1}".format("harshini","bhoomika")
+print(str1)
+
+str1=" hello my name is {} {}".format("harshini","bhoomika")
+print(str1)
